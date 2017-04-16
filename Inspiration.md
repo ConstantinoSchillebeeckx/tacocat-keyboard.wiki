@@ -1,3 +1,5 @@
+### Keyboards
+
 [atreus](https://atreus.technomancy.us/)
 
 [v.ea](http://oddforge.com/product/vea_information)
@@ -21,3 +23,9 @@ https://geekhack.org/index.php?topic=48718
 [keyboardio](https://shop.keyboard.io/)
 
 [stratos](https://imgur.com/a/J0WIa)
+
+### Keycaps
+
+http://pimpmykeyboard.com/dsa-granite-keyset/
+
+http://pimpmykeyboard.com/dsa-quartz-keycap-set/
