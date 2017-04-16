@@ -10,4 +10,4 @@ This is simply a collection of the various discussions I started on the web duri
 
 - [symmetric cherry mx switch eagle library](https://www.reddit.com/r/MechanicalKeyboards/comments/62vuvy/symmetric_cherry_mx_switch_eagle_library/)
 
-[working on wooden keys](https://www.reddit.com/r/MechanicalKeyboards/comments/5z59hi/modification_working_on_wooden_keys/)
+- [working on wooden keys](https://www.reddit.com/r/MechanicalKeyboards/comments/5z59hi/modification_working_on_wooden_keys/)
