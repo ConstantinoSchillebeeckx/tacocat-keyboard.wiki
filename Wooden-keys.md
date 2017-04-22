@@ -62,7 +62,7 @@ This is what our part looks like after the alignment pins have been drilled and 
 After the detailed cuts you can see that our keys have taken their final outside form. I'm not very happy about how this wood turned out, I don't think I'm going to be using it for the final version of the keyboard.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-6.jpg' />
 
-With the top setup finished, we can flip our part. Make sure you're flipping it around the proper axis, otherwise things won't line up; I've indicated the rotation axis with the blue lines and arrow.
+With the top setup finished, we can flip our part; I'm using [3/8" dowel pins](http://www.homedepot.com/p/General-Tools-1-5-in-x-3-8-in-Fluted-Dowel-Pins-840038/202252101). Make sure you're flipping it around the proper axis, otherwise things won't line up; I've indicated the rotation axis with the blue lines and arrow.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-7.jpg' />
 
 Our keys look like this with the bottom setup finished. If you use the file I provided, you'll notice that the 1/32" bit moves terribly slowly - I've done this to prevent the bit from snapping. Could we have a faster [feed rate](https://en.wikipedia.org/wiki/Speeds_and_feeds)? Maybe... But I don't feel like snapping end mills. :open_mouth: 
