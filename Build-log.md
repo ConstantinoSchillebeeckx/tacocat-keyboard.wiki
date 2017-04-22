@@ -74,8 +74,8 @@ We now move over to the laser cutter. As I mentioned in the previous step, I cre
 
 I didn't take a picture of the last step, but it's not critical. All we do is attach our stock back into the CNC with the bottom up and run the last cutting pass to cut the keys out of the stock. You'll notice that I've set the feed rate pretty low because I don't want my keys to drop straight down as they get cutout instead of vibrating up and potentially hitting the tool.
 
-Here are our final parts; I'm showing both the leopard hardwood as well as some walnut - I'm definitely liking the walnut better although I haven't decided what the final wood type will be. You might also notice the wall thickness of the keycaps is a bit beefy (see [thick-wall version of keys](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps/tree/thick-wall). I did this because the keys tended to break less with a thicker wall
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-10.jpg' />; If you want to cut out thin walled keys instead, find them [here](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps)
+Here are our final parts; I'm showing both the leopard hardwood as well as some walnut - I'm definitely liking the walnut better although I haven't decided what the final wood type will be. You might also notice the wall thickness of the keycaps is a bit beefy (see [thick-wall version of keys](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps/tree/thick-wall). I did this because the keys tended to break less with a thicker wall; If you want to cut out thin walled keys instead, find them [here](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps)
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-10.jpg' />
 
 # Case
 
