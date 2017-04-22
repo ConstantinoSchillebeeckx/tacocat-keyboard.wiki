@@ -66,6 +66,17 @@ After the detailed cuts you can see that our keys have taken their final outside
 With the top setup finished, we can flip our part. Make sure you're flipping it around the proper axis, otherwise things won't line up; I've indicated the rotation axis with the blue lines and arrow.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-7.jpg' />
 
+Our keys look like this with the bottom setup finished. If you use the file I provided, you'll notice that the 1/32" bit moves terribly slowly - I've done this to prevent the bit from snapping. Could we have a larger feed rate? Maybe ... But I don't feel like snapping end mills. You'll also notice a facing cut on the near the top pin - I did in hopes of being able to use it to align our part in the laser cutter bed. In the end I didn't use it though.
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-8.jpg' />
+
+We now move over to the laser cutter. As I mentioned in the previous step, I created a squared edge with the top of our stock, however I never used it to align our part in the laser bed.  In the end, I just aligned things by hand/eye and by moving the laser position into various spots to make sure things were aligned.  There's a better way to do this which I'll need to figure out, but for now it's fine. Another reason I'm not using this leopard hardwood is that the laser etching doesn't look good at all.
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-9.jpg' />
+
+I didn't take a picture of the last step, but it's not critical. All we do is attach our stock back into the CNC with the bottom up and run the last cutting pass to cut the keys out of the stock. You'll notice that I've set the feed rate pretty low because I don't want my keys to drop straight down as they get cutout instead of vibrating up and potentially hitting the tool.
+
+Here are our final parts; I'm showing both the leopard hardwood as well as some walnut - I'm definitely liking the walnut better.
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-10.jpg' />
+
 # Case
 
 # Assembly
