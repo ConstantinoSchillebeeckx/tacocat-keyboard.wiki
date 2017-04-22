@@ -1,6 +1,10 @@
 :construction: this repo is still in progress of being completed :construction:
 
-This guide will walk you through the assembly process of the tacocat keyboard PCB.
+This guide will walk you through the assembly process of the tacocat keyboard PCB, find more information about it [here](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/tree/master/PCB).
+
+The board can be ordered from OshPark by clicking the image below.
+
+<a href="https://oshpark.com/shared_projects/jsQ9hCTr"><img src="https://oshpark.com/assets/badge-5b7ec47045b78aef6eb9d83b3bac6b1920de805e9a0c227658eac6e19a045b9c.png" alt="Order from OSH Park"></img></a>
 
 ### PCB BOM
 
