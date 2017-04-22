@@ -16,3 +16,6 @@ The general layout and connectivity of the circuit boards is shown below; the tw
 ### BOM
 
 A complete list of materials needed to build the board can be found [here](https://www.digikey.com/classic/RegisteredUser/BOMBillOfMaterials.aspx?path=1&exist=1&id=5155922).
+
+
+### Assembly
