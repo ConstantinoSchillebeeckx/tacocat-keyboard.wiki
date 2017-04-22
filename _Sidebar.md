@@ -3,4 +3,5 @@
   - [Assembly](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#assembly)
   - [PCB](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#pcb)
   - [Wooden keys](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#wooden-keys)
+    - [CAM](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#cam)
   - [Case](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#case)
