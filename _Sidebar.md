@@ -1,6 +1,9 @@
 - [Home](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki)
 - Build LOG
   - [PCB](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/PCB)
+    - [Layout & design](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/PCB#layout--design)
+    - [BOM](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/PCB#bom)
+    - [Assembly](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/PCB#assembly)
   - [Wooden keys](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Wooden-keys)
     - [CAM](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Wooden-keys#cam)
     - [End mills](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Wooden-keys#end-mills)
