@@ -6,7 +6,7 @@
 
 # Wooden keys
 
-## CAM
+### CAM
 
 Cutting out wooden keys starts with a 3D model of the keys we need, I put together a small assembly of various keys (download [here](http://a360.co/2po9zOA)) and laid them out close to one another.  In the render below you'll see that I also added two holes for alignment pins. These pins will make more sense later, just know we need them because we will be cutting on two sides of our stock piece of wood - without them it'd be almost impossible to align things properly.
 
@@ -34,7 +34,15 @@ Once you have your CAM properly setup, you can export the G-code for the CNC.
 
 :fire: I've setup my model in SI units; depending on your CNC setup, you'll want to export your G-code in the proper units - in my case I exported everything in *Imperial* units.
 
-## Stock setup
+### End mills
+
+Before cutting out your parts, you'll need the proper end mills, I'm using the following:
+
+- [1/4" flat](https://www.amazon.com/CGC-Tools-CEM14F2-Primate-Diameter/dp/B00NHDT91I)
+- [1/8" ball nose](https://www.amazon.com/dp/B01AIMCLHY/ref=cm_sw_r_cp_ep_dp_6-d2ybDB1ZYP3)
+- [1/32" flat](https://www.amazon.com/gp/product/B006KVFBNE/)
+
+### Stock setup
 
 To ensure that our part get aligned properly after we flip it, we'll be using alignment pins. Instead of cutting holes into the CNC surface, I'm going to be using a sacrificial plank between our stock and the CNC surface. 
 
@@ -46,6 +54,17 @@ You'll notice I've attached this sacrificial piece with 4 screws and ensured it 
 Then we attach our stock, I'm using a piece of leopard hardwood to test how the keys turn out. **Plane it** and attach it to your sacrificial plate and ensure it sits flush with it.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/wooden_keycaps-2.jpg'/>
 
+Zero all your axes and make sure your screws stay out of the way; here I'm comparing to a previously cut piece to get a sense of where my cuts are going to land - looks like the screws won't get hit!
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-3.jpg' />
+
+This is what our part looks like after the alignment pins have been drilled and the top roughing cut has finished; our keys are starting to take shape!
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-5.jpg' />
+
+After the detailed cuts you can see that our keys have taken their final outside form. I'm not very happy about how this wood turned out, I don't think I'm going to be using it for the final version of the keyboard.
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-6.jpg' />
+
+With the top setup finished, we can flip our part. Make sure you're flipping it around the proper axis, otherwise things won't line up; I've indicated the rotation axis with the blue lines and arrow.
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-7.jpg' />
 
 # Case
 
