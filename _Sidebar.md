@@ -8,5 +8,6 @@
     - [Stock setup](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#stock-setup)
   - [Case](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#case)
 - Resources
-  - [Tools]()
-  - [Discussion]()
+  - [Tools](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Tools)
+  - [Discussion](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Discussion)
+  - [Inspiration](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Inspiration)
