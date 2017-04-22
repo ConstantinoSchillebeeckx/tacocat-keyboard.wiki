@@ -8,6 +8,8 @@ The board can be ordered from OshPark by clicking the image below.
 
 ### Layout
 
+The general layout and connectivity of the circuit boards is shown below; the two boards communicate via the I2C bus
+
 <img src="https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/circuit_layout.png" width=500 />
 
 
