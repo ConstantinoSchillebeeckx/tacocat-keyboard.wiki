@@ -1,3 +1,5 @@
+The guide below will walk you through the process of cutting out Cherry MX switches from wood. It assumes you've got access to a CNC machine and a laser cutter.
+
 ### CAM
 
 Cutting out wooden keys starts with a [3D model](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps) of the keys we need, I put together a small assembly of various keys (download [here](http://a360.co/2po9zOA)) and laid them out close to one another.  
