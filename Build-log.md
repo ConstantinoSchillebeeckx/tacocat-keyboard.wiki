@@ -23,6 +23,11 @@ From CAD (computer aided design) we jump into CAM (computer aided manufacturing)
 - setup4 (same as setup2)
   - cutout the keys
 
+When putting together your *setups* it's important that the work coordinate system (WCS) be placed in the proper position (and with Z pointing 'up'). In the images below, you'll notice the WCS has been placed at the center of one of the pins; you'll also notice that as the part is flipped, the WCS of the new setup is essentially in the same spot (from the perspective of the machine) - this ensure things are aligned on both sides of the setups.
+
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/cam_SS_top.png' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/cam_SS_bottom.png' />
+
 # Case
 
 # Assembly
