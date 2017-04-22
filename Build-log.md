@@ -30,16 +30,20 @@ When putting together your *setups* it's important that the work coordinate syst
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/cam_SS_top.png' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/cam_SS_bottom.png' />
 
+Once you have your CAM properly setup, you can export the G-code for the CNC.
+
+:fire: I've setup my model in SI units; depending on your CNC setup, you'll want to export your G-code in the proper units - in my case I exported everything in *Imperial* units.
+
 ## Stock setup
 
 To ensure that our part get aligned properly after we flip it, we'll be using alignment pins. Instead of cutting holes into the CNC surface, I'm going to be using a sacrificial plank between our stock and the CNC surface. 
 
-:exclamation: You'll want to plane both contact surfaces so that they are perfectly parallel - this is important because if they aren't, things won't align when flipping your stock.
+:fire: You'll want to plane both contact surfaces so that they are perfectly parallel - this is important because if they aren't, things won't align when flipping your stock.
 
 You'll notice I've attached this sacrificial piece with 4 screws and ensured it sits flush with the CNC surface.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/wooden_keycaps-1.jpg'/>
 
-Then I attach our stock, I'm using a piece of leopard hardwood to test how the keys turn out. **Plane it** and attach it to your sacrificial plate and ensure it sits flush with it.
+Then we attach our stock, I'm using a piece of leopard hardwood to test how the keys turn out. **Plane it** and attach it to your sacrificial plate and ensure it sits flush with it.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/wooden_keycaps-2.jpg'/>
 
 
