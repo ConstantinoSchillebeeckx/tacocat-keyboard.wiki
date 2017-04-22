@@ -8,7 +8,7 @@
 
 ### CAM
 
-Cutting out wooden keys starts with a 3D model of the keys we need, I put together a small assembly of various keys (download [here](http://a360.co/2po9zOA)) and laid them out close to one another.  In the render below you'll see that I also added two holes for alignment pins. These pins will make more sense later, just know we need them because we will be cutting on two sides of our stock piece of wood - without them it'd be almost impossible to align things properly.
+Cutting out wooden keys starts with a [3D model](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps) of the keys we need, I put together a small assembly of various keys (download [here](http://a360.co/2po9zOA)) and laid them out close to one another.  In the render below you'll see that I also added two holes for alignment pins. These pins will make more sense later, just know we need them because we will be cutting on two sides of our stock piece of wood - without them it'd be almost impossible to align things properly.
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/render_cam.png' />
 
@@ -32,7 +32,7 @@ When putting together your *setups* it's important that the work coordinate syst
 
 Once you have your CAM properly setup, you can export the G-code for the CNC.
 
-:fire: I've setup my model in SI units; depending on your CNC setup, you'll want to export your G-code in the proper units - in my case I exported everything in *Imperial* units.
+:fire: I've setup my model in *SI* units (mm); depending on your CNC setup, you'll want to export your G-code in the proper units - in my case I exported everything in *Imperial* units (inches).
 
 ### End mills
 
@@ -74,8 +74,8 @@ We now move over to the laser cutter. As I mentioned in the previous step, I cre
 
 I didn't take a picture of the last step, but it's not critical. All we do is attach our stock back into the CNC with the bottom up and run the last cutting pass to cut the keys out of the stock. You'll notice that I've set the feed rate pretty low because I don't want my keys to drop straight down as they get cutout instead of vibrating up and potentially hitting the tool.
 
-Here are our final parts; I'm showing both the leopard hardwood as well as some walnut - I'm definitely liking the walnut better.
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-10.jpg' />
+Here are our final parts; I'm showing both the leopard hardwood as well as some walnut - I'm definitely liking the walnut better although I haven't decided what the final wood type will be. You might also notice the wall thickness of the keycaps is a bit beefy (see [thick-wall version of keys](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps/tree/thick-wall). I did this because the keys tended to break less with a thicker wall
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-10.jpg' />; If you want to cut out thin walled keys instead, find them [here](https://github.com/ConstantinoSchillebeeckx/cherry-mx-keycaps)
 
 # Case
 
