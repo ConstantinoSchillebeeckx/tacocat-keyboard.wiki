@@ -1,12 +1,10 @@
 - [Home](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki)
-- [Build LOG](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log)
-  - [Assembly](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#assembly)
+- Build LOG
   - [PCB](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#pcb)
-  - [Wooden keys](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#wooden-keys)
-    - [CAM](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#cam)
-    - [End mills](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#end-mills)
-    - [Stock setup](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#stock-setup)
-  - [Case](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Build-log#case)
+  - [Wooden keys](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Wooden-keys)
+    - [CAM](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Wooden-keys#cam)
+    - [End mills](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Wooden-keys#end-mills)
+    - [Stock setup](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Wooden-keys#stock-setup)
 - Resources
   - [Tools](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Tools)
   - [Discussion](https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/wiki/Discussion)
