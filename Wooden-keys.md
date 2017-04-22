@@ -1,4 +1,6 @@
-The guide below will walk you through the process of cutting out Cherry MX switches from wood. It assumes you've got access to a CNC machine and a laser cutter. If all goes well, your keys might look like this:
+The guide below will walk you through the process of cutting out Cherry MX switches from wood. It assumes you've got access to a CNC machine and a laser cutter. 
+
+If all goes well, your keys might look like this:
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-10.jpg' />
 
 ### CAM
