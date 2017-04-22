@@ -70,7 +70,7 @@ Our keys look like this with the bottom setup finished. If you use the file I pr
 You'll also notice a facing cut on the top-right, near the top pin - I did this in hopes of being able to use it to align our part in the laser cutter bed. In the end I didn't use it though.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-8.jpg' />
 
-
+<br>
 We now move over to the laser cutter. As I mentioned in the previous step, I created a squared edge with the top of our stock, however I never used it to align our part in the laser bed.  In the end, I just aligned things by hand/eye and by moving the laser position into various spots to make sure things were aligned.  There's a better way to do this which I'll need to figure out, but for now it's fine. Another reason I'm not using this leopard hardwood is that the laser etching doesn't look good at all.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/wooden_keycaps-9.jpg' />
 
