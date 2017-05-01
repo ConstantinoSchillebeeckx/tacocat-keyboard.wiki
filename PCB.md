@@ -29,18 +29,44 @@ I've designed the board with as many through hole components as I could to make 
 - a good light & loop
 - some sort of volt meter to check continuity
 
+#### Micro USB
+
 We begin with perhaps the most difficult part to solder: the micro USB port. If you haven't soldered something this small, I'd recommend you watch this [video](https://www.youtube.com/watch?v=jGZKsuaJlpo&t=37m18s) for some great advice. My approach was to tin the pins on both the board and the port. With a wish and a prayer hopefully you get some good connectivity.
 
 :whale: on the next revision of the PCB, I'll be using a [different micro USB port](https://www.digikey.com/product-detail/en/wurth-electronics-inc/629105136821/732-3155-1-ND/2627308) that has (I'm hoping) pins that are a bit easier to solder; I'll also be making the pads longer.
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-1.jpg' />
+
+#### LIPO JST
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-2.jpg' />
+
+### TRRS
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-3.jpg' />
+
+#### Pogo pins
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-4.jpg' />
+
+#### LEDs
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-5.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-6.jpg' />
+
+#### Passives
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-7.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-8.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-9.jpg' />
+
+#### Headers
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-10.jpg' />
+
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-10.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-11.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-12.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-13.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-14.jpg' />
 
