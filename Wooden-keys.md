@@ -47,7 +47,7 @@ Before cutting out your parts, you'll need the proper end mills, I'm using the f
 
 To ensure that our part get aligned properly after we flip it, we'll be using alignment pins. Instead of cutting holes into the CNC surface, I'm going to be using a sacrificial plank between our stock and the CNC surface. 
 
-:fire: You'll want to plane both contact surfaces so that they are perfectly parallel - this is important because if they aren't, things won't align when flipping your stock.
+:whale: You'll want to plane both contact surfaces so that they are perfectly parallel - this is important because if they aren't, things won't align when flipping your stock.
 
 You'll notice I've attached this sacrificial piece with 4 screws and ensured it sits flush with the CNC surface.
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/wooden_keycaps-1.jpg'/>
