@@ -63,10 +63,11 @@ We begin with perhaps the most difficult part to solder: the micro USB port. If 
 #### Headers
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-10.jpg' />
-
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-10.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-11.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-12.jpg' />
+
+#### Cherry MX switches
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-13.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-14.jpg' />
 
