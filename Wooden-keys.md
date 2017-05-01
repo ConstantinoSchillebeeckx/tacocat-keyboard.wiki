@@ -33,7 +33,7 @@ When putting together your *setups* it's important that the work coordinate syst
 
 Once you have your CAM properly setup, you can export the G-code for the CNC through the *Post Process* menu.
 
-:fire: I've setup my model in *SI* units (mm); depending on your CNC setup, you'll want to export your G-code in the proper units - in my case I exported everything in *Imperial* units (inches).
+:whale: I've setup my model in *SI* units (mm); depending on your CNC setup, you'll want to export your G-code in the proper units - in my case I exported everything in *Imperial* units (inches).
 
 ### End mills
 
@@ -54,7 +54,7 @@ You'll notice I've attached this sacrificial piece with 4 screws and ensured it 
 
 Then we attach our stock, I'm using a piece of leopard hardwood to test how the keys turn out. **Plane it** and attach it to your sacrificial plate and ensure it sits flush with it.
 
-:fire: the CAM model uses stock that is 17mm thick; I've planed my piece of hardwood down to that exact dimension.
+:whale: the CAM model uses stock that is 17mm thick; I've planed my piece of hardwood down to that exact dimension.
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/wooden_keycaps-2.jpg'/>
 
