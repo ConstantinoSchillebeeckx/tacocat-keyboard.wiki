@@ -77,7 +77,7 @@ With a single row finished, I attached the board to a random Arduino I had layin
 
 For those wondering, I checked the current draw on a full half board of 22 LEDs
 
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/current-draw.png' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/current_draw.png' />
 
 I found that:
 - at full brightness of all three colors, draw was ~0.8A (0.036A per LED)
