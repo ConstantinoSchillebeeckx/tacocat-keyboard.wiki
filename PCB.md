@@ -28,19 +28,15 @@ I've designed the board with as many through hole components as I could to make 
 - small diameter solder
 - a good light & loop
 
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-1.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-2.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-3.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-4.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-5.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-6.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-7.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-8.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-9.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-10.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-11.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-12.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-13.png' />
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-14.png' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-1.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-2.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-3.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-4.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-5.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-6.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-7.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-8.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-9.jpg' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-10.jpg' />
 
 [video](https://www.youtube.com/watch?v=jGZKsuaJlpo&t=37m18s)
