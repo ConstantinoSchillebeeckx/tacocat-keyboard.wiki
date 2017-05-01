@@ -1,5 +1,3 @@
-:construction: this repo is still in progress of being completed :construction:
-
 This guide will walk you through the assembly process of the tacocat keyboard PCB.
 
 The board can be ordered from [OshPark](https://oshpark.com/) by clicking the image below.
