@@ -46,7 +46,7 @@ When soldering the JST connection on the underside of the board, don't forget to
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-2.jpg' />
 
-### TRRS (underside)
+#### TRRS (underside)
 
 Add the TRRS passthrough jacks on the underside **left** half of the keyboard. This is the point where I wasn't careful and added them to the wrong side 😢 
 
