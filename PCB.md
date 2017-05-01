@@ -26,6 +26,7 @@ I've designed the board with as many through hole components as I could to make 
 - small diameter solder
 - a good light & loop
 - some sort of volt meter to check continuity
+- tweezers
 
 #### Before starting
 
