@@ -20,13 +20,15 @@ A complete list of materials needed to build the board can be found [here](https
 
 ### Assembly
 
-**A note on tools** I've designed the board with as many through hole components as I could to make it easier to solder for those that don't have a lot of experience with it. That being said, there are multiple [SMD](https://en.wikipedia.org/wiki/Surface-mount_technology) components which are quite small and can be difficult to solder. Having the proper tools will make this much easier including:
+**A note on tools** 
+
+I've designed the board with as many through hole components as I could to make it easier to solder for those that don't have a lot of experience with it. That being said, there are multiple [SMD](https://en.wikipedia.org/wiki/Surface-mount_technology) components which are quite small and can be difficult to solder. Having the proper tools will make this much easier including:
 - a small tipped soldering iron
 - flux
 - small diameter solder
 - a good light & loop
 
-<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-1.png' />
+<img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-1.png' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-2.png' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-3.png' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/blob/master/assets/img/pcb-4.png' />
