@@ -31,7 +31,7 @@ I've designed the board with as many through hole components as I could to make 
 
 We begin with perhaps the most difficult part to solder: the micro USB port. If you haven't soldered something this small, I'd recommend you watch this [video](https://www.youtube.com/watch?v=jGZKsuaJlpo&t=37m18s) for some great advice. My approach was to tin the pins on both the board and the port. With a wish and a prayer hopefully you get some good connectivity.
 
-:poop: on the next revision of the PCB, I'll be using a different micro USB port that has (I'm hoping) pins that are a bit easier to solder. I'll also be making the pads longer in hopes of making it easier to solder this connector.
+🐳  on the next revision of the PCB, I'll be using a different micro USB port that has (I'm hoping) pins that are a bit easier to solder. I'll also be making the pads longer in hopes of making it easier to solder this connector.
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-1.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-2.jpg' />
