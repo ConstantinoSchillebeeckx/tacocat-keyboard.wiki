@@ -83,6 +83,8 @@ I found that:
 - each color drew the same amount of current no matter the brightness
 - even a PWM value of 100 is quite bright!
 
+NOTE: the above values were recorded at 5V, whereas as the system will be running at 3.3V.
+
 #### Passives
 
 Next we do all the passives (capacitors & diodes) - you can solder these on either the top or bottom side. I'd recommend placing them all first and then soldering them all in place; this will make things go faster.
@@ -91,6 +93,9 @@ Next we do all the passives (capacitors & diodes) - you can solder these on eith
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-7.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-8.jpg' />
+
+Before you go soldering the ESP32 in, I highly recommend that you check the continuity of all the power pins. To do that, check that the `VBAT` & `VUSB`  pins aren't shorted with any of the other header pins (use the continuity tester).
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-9.jpg' />
 
 #### Headers
