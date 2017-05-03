@@ -93,9 +93,6 @@ Next we do all the passives (capacitors & diodes) - you can solder these on eith
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-7.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-8.jpg' />
-
-Before you go soldering the ESP32 in, I highly recommend that you check the continuity of all the power pins. To do that, check that the `VBAT` & `VUSB`  pins aren't shorted with any of the other header pins (use the continuity tester).
-
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-9.jpg' />
 
 #### Headers
@@ -104,6 +101,9 @@ For the male headers, I like to use a breadboard to get them aligned properly; p
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-10.jpg' />
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-11.jpg' />
+
+Before you go soldering the ESP32 in, I highly recommend that you check the continuity of all the power pins. To do that, check that the `VBAT` & `VUSB`  pins aren't shorted with any of the other header pins (use the continuity tester).
+
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-12.jpg' />
 
 #### Cherry MX switches
