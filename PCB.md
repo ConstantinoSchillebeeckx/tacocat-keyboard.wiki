@@ -30,7 +30,7 @@ I've designed the board with as many through hole components as I could to make 
 
 #### Before starting
 
-Because the boards are symmetric, and if you're working on both sides as the same time, it's easy to get confused which board is which. During assembly, I added parts where I shouldn't have because it's difficult to tell the boards apart. I'd suggest putting a colored sticky note on one of the boards to distinguish it from the other.
+Because the boards are symmetric, and if you're working on both sides as the same time, it's easy to get confused which board is which. During assembly, I added parts where I shouldn't have because it's difficult to tell the boards apart. I'd suggest putting a colored sticky note on one of the boards to distinguish it from the other OR just working on one board at a time!
 
 #### Micro USB (underside)
 
