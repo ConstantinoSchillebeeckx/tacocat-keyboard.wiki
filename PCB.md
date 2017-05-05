@@ -104,7 +104,9 @@ For the male headers, I like to use a breadboard to get them aligned properly; p
 
 Before you go soldering the ESP32 in, I highly recommend that you check the continuity of all the power pins. To do that, check that the `VBAT` & `VUSB`  pins aren't shorted with any of the other header pins (use the continuity tester).
 
-You'll also want to unsolder the built-in LIPO plug that comes with the Sparkfun board, otherwise the board that installs on the right half won't fit. Speaking of which, be careful to solder the boards in the correct way; notice that one sits upside down compared to the other.
+You'll also want to unsolder the built-in LIPO plug that comes with the Sparkfun board, otherwise the board that installs on the right half won't fit. 
+
+:whale: Speaking of which, be careful to solder the boards in the correct way; notice that one sits upside down compared to the other.
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-12.jpg' />
 
