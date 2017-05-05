@@ -106,7 +106,7 @@ Before you go soldering the ESP32 in, I highly recommend that you check the cont
 
 You'll also want to unsolder the built-in LIPO plug that comes with the Sparkfun board, otherwise the board that installs on the right half won't fit. 
 
-:whale: Speaking of which, be careful to solder the boards in the correct way; notice that one sits upside down compared to the other.
+:whale: Speaking of which, be careful to solder the boards in the correct way; notice that one sits upside down compared to the other. The left keyboard half gets the ESP32 installed with the Sparkfun logo visible; the right keyboard half gets the ESP32 installed with the Sparkfun logo hidden.
 
 <img src='https://github.com/ConstantinoSchillebeeckx/tacocat-keyboard/raw/master/assets/img/pcb-12.jpg' />
 
