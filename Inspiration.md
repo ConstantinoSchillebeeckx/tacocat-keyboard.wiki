@@ -35,3 +35,5 @@ http://pimpmykeyboard.com/dsa-quartz-keycap-set/
 [engineering plot](http://www.dafont.com/engineering-plot.font)
 
 [gotham rounded](http://fontsgeek.com/fonts/Gotham-Rounded-Light)
+
+[neutra drafting](http://fontsgeek.com/fonts/Neutra-Display-Drafting-Alt)
