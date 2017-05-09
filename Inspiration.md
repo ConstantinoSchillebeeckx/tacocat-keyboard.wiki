@@ -29,3 +29,8 @@ https://geekhack.org/index.php?topic=48718
 http://pimpmykeyboard.com/dsa-granite-keyset/
 
 http://pimpmykeyboard.com/dsa-quartz-keycap-set/
+
+### Fonts
+
+[engineering plot](http://www.dafont.com/engineering-plot.font)
+[gotham rounded](http://fontsgeek.com/fonts/Gotham-Rounded-Light)
